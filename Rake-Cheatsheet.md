@@ -1,6 +1,6 @@
 Run unit tests: `bundle exec rspec`
 
-Run database migrations: `rake db:seed`
+Run database migrations: `rake db:migrate`
 
 Seed database: `rake db:seed`
 
