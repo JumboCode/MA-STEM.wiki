@@ -1,6 +1,9 @@
 Run unit tests: `bundle exec rspec`
+
 Run database migrations: `rake db:seed`
+
 Seed database: `rake db:seed`
+
 Drop and recreate database (when all else fails -- only for local testing database!): 
 ```
 rake db:drop
