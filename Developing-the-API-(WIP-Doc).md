@@ -1,7 +1,9 @@
 ## Models
 #### Resource
 Attributes: `title`, `location`, `r_type`, `description`, `link`
+
 Methods: none yet! Currently just validates the presence of the required fields
+
 Tests: `/spec/models/resource_spec.rb`
 
 
