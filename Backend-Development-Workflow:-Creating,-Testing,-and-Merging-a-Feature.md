@@ -37,3 +37,7 @@ Congrats on finishing your feature! Here's what you need to do to get it merged:
 6. Wait for feedback from the team. Once the PR has two approving reviews and no requested changes, if you're able to merge it into master, go for it! Feel free to reach out to Caroline/Dan/someone else on the team if you encounter any merge conflicts or want help merging your branch.
 7. Once your branch has been merged into master, run tests on the master branch and run the app locally to confirm that everything works as expected.
 8. Delete your feature branch. Nice work!
+
+
+### Common Rails Bugs & Stuff
+* Sometimes Rspec is weird and stuff that partially matches will pass tests when you don't think it should. Examples: "Couldn't find resource" == "Couldn't find resource with some location" and [June 10 2018 - June 15 2018] == [June 10 2018 - June 25 2018] in the eyes of Rspec. It's weird. Just pick examples that force it to fail when it should fail! 
