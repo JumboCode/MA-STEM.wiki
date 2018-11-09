@@ -9,6 +9,7 @@ Seed database: `rake db:seed`
 Seeding the database populates your local testing database with the data from the `db/seeds.rb` file. If you want to test whether an endpoint returns something, for example, you'll want to have dummy data in the seeds file for it to return! Instructions for adding dummy data can be found in the wiki for backend development. Once you've added data to the `seeds.rb` file, use this command to populate the database with this fake data. You only need to do this if you've added something to the seeds file.
 
 Drop and recreate database (when all else fails!)
+*update 11/8/18: you can rebuild the database using Mohsin's script: `./bin/dev/redo_db.sh`*
 ```
 rake db:drop
 rake db:create
