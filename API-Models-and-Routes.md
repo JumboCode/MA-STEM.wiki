@@ -4,7 +4,7 @@ Endpoints: /professionalpaths (return all professional paths in JSON list), crea
 
 ## Interests
 Attributes: name
-Relationships: has_many Careers
+Relationships: has_and_belongs_to_many Careers
 Endpoints: get all interests
 
 ## Fields 
@@ -19,7 +19,7 @@ Endpoints: /resources (get all resources in JSON list), /resources/id/# (get exi
 
 ## Careers
 Attributes: default information for each r_type, description, list of associated skills/strengths?
-Relationships: belongs_to Field, has_many Interests
+Relationships: belongs_to Field, has_and_belongs_to_many Interests
 Endpoints: get all careers with a given interest, get a career by ID
 
 # Intended UX Flow for Build your Path to STEM
