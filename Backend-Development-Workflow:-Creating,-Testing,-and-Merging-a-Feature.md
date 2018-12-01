@@ -13,7 +13,7 @@ When you start developing a new feature, follow these steps:
 `bundle exec rspec`
 Always run tests from the base MA-STEM directory! Otherwise, you'll only be testing whatever tests are in your current working directory -- if you do that, you'll usually see all tests passed and 0 examples.
 
-## Running the app locally
+### Running the app locally
 To run just the backend, `rails server`. To run the backend and frontend at the same time, you'll need to do `rails server -p 3001`, and then in a separate console, `npm start` -- the frontend will be running on `localhost:3000` and the backend on `localhost:3001`
 
 In order to get any meaningful feedback about whether an endpoint is working as expected, you'll need to seed the database with some dummy data. To do this, open `db/seeds.rb`, and create new objects of whatever model you're trying to test. So, to test the resources endpoint, you'll want to create a new Resource, and assign all relevant attributes:
@@ -50,7 +50,6 @@ You can rely on our continuous integration (CI) tool, Travis, to run the unit te
 > A good code reviewer spends the time to try to understand the ultimate goals of the code changes, by going back to the original requirements. Is there a work item tracking this? A spec? What exactly was it asking for?
 -- skip the first few bullet points, but read points 5-10, especially 6 (on reviewing tests) and 9 (on reacting to PR feedback and building shared context for the future)
 [Top Ten Pull Request Review Mistakes](https://blog.scottnonnenberg.com/top-ten-pull-request-review-mistakes/)
-
 
 ### A Running List of Common Rails Bugs & Stuff
 * Sometimes Rspec is weird and stuff that partially matches will pass tests when you don't think it should. Examples: "Couldn't find resource" == "Couldn't find resource with some location" and [June 10 2018 - June 15 2018] == [June 10 2018 - June 25 2018] in the eyes of Rspec. It's weird. Just pick examples that force it to fail when it should fail!
