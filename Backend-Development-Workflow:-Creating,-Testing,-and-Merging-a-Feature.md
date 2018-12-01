@@ -27,17 +27,30 @@ var_name = Resource.create (
 )
 ```
 
-### Merging your feature
+### Opening a Pull Request
 Congrats on finishing your feature! Here's what you need to do to get it merged:
 1. If your feature exposes a new endpoint (route) or makes changes to an existing endpoint, modify the README file to include your route and its desired behavior. This change should be included in your pull request!
 2. Pull master and make sure your branch is up to date with the current version.
 3. Switch to your branch on the Github UI and click "Open a Pull Request". In your pull request, please describe the feature you've implemented, where reviewers should look for significant changes, and any technical decisions you made. Please also make sure to connect your pull request with the issue you were initially assigned!
-4. Request reviews from Caroline and Dan so that we're notified - other members of the team are expected to review PRs as well!
+4. Request reviews from Caroline and/or Dan so that we're notified - other members of the team are expected to review PRs as well!
 5. Move the Issue from "In Progress" to "Review/QA"
 6. Wait for feedback from the team. Once the PR has two approving reviews and no requested changes, if you're able to merge it into master, go for it! Feel free to reach out to Caroline/Dan/someone else on the team if you encounter any merge conflicts or want help merging your branch.
-7. Once your branch has been merged into master, run tests on the master branch and run the app locally to confirm that everything works as expected.
-8. Delete your feature branch. Nice work!
+
+For more information on writing effective pull requests, check out this article: [Atlassian's Guide to Writing PRs](https://www.atlassian.com/blog/git/written-unwritten-guide-pull-requests) -- this has some really useful notes, and contains an example of a strong pull request that may be helpful! Ideally, when you open a pull request, the comment should contain enough documentation that someone who hasn't contributed much to the part of the project you're working on could understand the goal of the PR, what you changed, and why.
+
+### Merging your Pull Request
+1. Once your branch has been merged into master, run tests on the master branch and run the app locally to confirm that everything works as expected.
+2. Delete your feature branch. Nice work!
+
+### Reviewing Other People's Code
+Reviewing code written by others is a really important skill! Part of your responsibility as a developer is to use the skills you've gained by contributing to the project to review the contributions of others, ask questions, and make sure the code that gets merged into master is clean, organized, and well-tested. 
+
+You can rely on our continuous integration (CI) tool, Travis, to run the unit tests on the branch and display on the PR the status of builds -- if they're failing, it means the tests aren't passing. This means you don't necessarily need to pull the branch and run tests locally - focus on code changes and ensuring that the features added (described in the pull request itself and in any documentation added - i.e. in the README - as part of this pull request) align with the connected ticket and that the code changes accomplish the stated goals.
+  
+> A good code reviewer spends the time to try to understand the ultimate goals of the code changes, by going back to the original requirements. Is there a work item tracking this? A spec? What exactly was it asking for?
+-- skip the first few bullet points, but read points 5-10, especially 6 (on reviewing tests) and 9 (on reacting to PR feedback and building shared context for the future)
+[Top Ten Pull Request Review Mistakes](https://blog.scottnonnenberg.com/top-ten-pull-request-review-mistakes/)
 
 
-### Common Rails Bugs & Stuff
-* Sometimes Rspec is weird and stuff that partially matches will pass tests when you don't think it should. Examples: "Couldn't find resource" == "Couldn't find resource with some location" and [June 10 2018 - June 15 2018] == [June 10 2018 - June 25 2018] in the eyes of Rspec. It's weird. Just pick examples that force it to fail when it should fail! 
+### A Running List of Common Rails Bugs & Stuff
+* Sometimes Rspec is weird and stuff that partially matches will pass tests when you don't think it should. Examples: "Couldn't find resource" == "Couldn't find resource with some location" and [June 10 2018 - June 15 2018] == [June 10 2018 - June 25 2018] in the eyes of Rspec. It's weird. Just pick examples that force it to fail when it should fail!
