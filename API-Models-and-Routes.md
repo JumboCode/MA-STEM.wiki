@@ -1,3 +1,5 @@
+![Diagram of relationships between Models](https://docs.google.com/drawings/d/e/2PACX-1vQduH1qVIa0MUE74YwbS7qVjaNA9ZRF2Z-XBdGQ8k24A0SqauGSk0ueYOfk8KuUoMCrDeKPFaIiGexx/pub?w=960&h=720)
+
 ## ProfessionalPaths
 Attributes: name, title, description, contact (string)
 Endpoints: /professionalpaths (return all professional paths in JSON list), create (post new professional path), update (update existing professional path by ID), (TODO) get by ID?, delete (remove existing professional path by ID)
